@@ -6,8 +6,9 @@ jobs:
     steps:
       - name: checkout repo
         uses: actions/checkout@v4
-      - name: multiline command
+      - name: Show runner details
         run: |
           uname -a
-          ls -l
-          ls -l | wc -l
+          ls -la
+      - name: Count files in the repository
+        run: find . -type f | wc -l
