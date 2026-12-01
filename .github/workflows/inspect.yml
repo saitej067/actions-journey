@@ -1,0 +1,13 @@
+name: inspect
+on: push
+jobs:
+  checkout:
+    runs-on: ubuntu-latest
+    steps:
+      - name: checkout repo
+        uses: github/checkout@v4
+      - name: multiline command
+        run: |
+          uname -a
+          ls -l
+          ls -l | wc -l
