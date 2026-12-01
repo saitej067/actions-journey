@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: checkout repo
-        uses: github/checkout@v4
+        uses: actions/checkout@v4
       - name: multiline command
         run: |
           uname -a
