@@ -1,0 +1,8 @@
+name: region-workflow
+on: push
+jobs:
+  region-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: varible from external
+        run: echo " Deploying to ${{ var.DEPLOY_REGION }}"
