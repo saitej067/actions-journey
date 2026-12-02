@@ -5,4 +5,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: varible from external
-        run: echo " Deploying to ${{ var.DEPLOY_REGION }}"
+        run: echo " Deploying to ${{ vars.DEPLOY_REGION }}"
