@@ -7,7 +7,7 @@ jobs :
       - name: run tests
         run: echo "tests completed"
       - name: Deploy
-        if: github.ref=='/ref/head/main'
+        if: github.ref=='/ref/heads/main'
         run: echo "deployed"
 
 
