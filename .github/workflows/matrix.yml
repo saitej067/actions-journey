@@ -1,7 +1,7 @@
 name: matrix-workflow
 on: push
 jobs:
-  keys:
+  tests:
     runs-on: ubuntu-latest
     strategy:
       matrix:
