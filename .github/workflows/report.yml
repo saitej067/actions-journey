@@ -7,7 +7,7 @@ jobs:
       - name: create fle
         run: date > report.txt
       - name: upload file
-        uses: action/upload-artifact@v4
+        uses: actions/upload-artifact@v4
         with:
           name: build-report
           path: report.txt
