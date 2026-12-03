@@ -1,0 +1,8 @@
+name: build-info
+runs:
+  using: composite
+  steps:
+    - run: echo "Branch $github.ref_name"
+      shell: bash
+    - run: echo "Commit $github_sha"
+      shell: bash
