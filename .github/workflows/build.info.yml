@@ -1,4 +1,4 @@
-name: build-info:
+name: build-info
 on: push 
 jobs:
   build:
