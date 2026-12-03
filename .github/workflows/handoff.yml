@@ -1,0 +1,17 @@
+name: handover
+on: push
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: create a file
+        run: echo "miss you pa" > app.txt
+  verify:
+    runs-on: ubuntu-latest
+    needs: build
+    steps:
+      - name: download file
+        uses: actions/download-artifact@v4
+      - name: test
+        run: test -f app.txt
+
