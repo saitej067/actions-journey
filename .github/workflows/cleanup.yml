@@ -9,7 +9,7 @@ jobs:
       - name: Flaky check
         run: phthon --version
       - name: stop test database
-        if: failure()
+        if: always()
         run: echo "database is stopped"
 
 
