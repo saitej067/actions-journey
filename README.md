@@ -1,2 +1,2 @@
-![ci](https://github.com/priya/demo/actions/workflows/ci.yml/badge.svg)
+![ci](https://github.com/saitej@67/actions-journey/actions/workflows/tidy.yml/badge.svg)
 # actions-journey
