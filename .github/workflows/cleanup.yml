@@ -7,7 +7,7 @@ jobs:
       - name: Start test database
         run: echo "database is started"
       - name: Flaky check
-        run: phthon --version
+        run: exit 1
       - name: stop test database
         if: always()
         run: echo "database is stopped"
