@@ -1,0 +1,14 @@
+name: upload
+on: push
+jobs:
+  uplod-file:
+    runs-on: ubuntu-latest
+    steps:
+      - name: create fle
+        run: date > report.txt
+      - name: upload file
+        uses: action/upload-artifact@v4
+        with:
+          name: build-report
+          path: report.txt
+          retention-days: 5

@@ -1,9 +1,0 @@
-name: format_label
-on: push
-jobs:
-  label_format:
-    runs-on: ubuntu-latest
-    steps:
-      - name: labeling 
-        run: echo "{{ format('build-{0}-{1}',github.run_number,git.ref_name }}"
-
