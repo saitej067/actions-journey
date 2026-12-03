@@ -6,6 +6,7 @@ jobs :
     steps:
       - name: run tests
         run: echo "tests completed"
+      - run: echo "{{ git.reg }}"
       - name: Deploy
         if: github.ref=='/ref/heads/main'
         run: echo "deployed"
